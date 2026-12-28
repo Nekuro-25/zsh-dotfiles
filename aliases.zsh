@@ -41,3 +41,6 @@ alias lgs='lazygit -p "$(git rev-parse --show-toplevel 2>/dev/null || echo .)"'
 alias gs="git status -sb"
 alias gd="git diff"
 alias gl="git log --oneline -n 10"
+
+# Repo misc-dotfiles (file tetap di ~/.config): gmisc status, gmisc add -u, ...
+alias gmisc='git --git-dir=$HOME/.local/share/misc-dotfiles.git --work-tree=$HOME/.config'
